@@ -61,5 +61,6 @@
     </div>
 </div>
 
+<script src="{{ url('/js/loading.js') }}"></script>
 </body>
 </html>
