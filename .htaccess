@@ -1,0 +1,6 @@
+# kalau dibuka lewat localhost/management_digital_printing_laravel langsung dilempar ke folder public
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /management_digital_printing_laravel/
+    RewriteRule ^(?!public/)(.*)$ public/$1 [R=302,L]
+</IfModule>

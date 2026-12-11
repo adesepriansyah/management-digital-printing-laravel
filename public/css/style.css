@@ -1,0 +1,100 @@
+body {
+    background-color: #eef1f5;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100vh;
+    background-color: #0d6efd;
+}
+
+.sidebar .logo {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 18px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    margin-bottom: 10px;
+}
+
+.sidebar a {
+    display: block;
+    color: #e3ecff;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #0b5ed7;
+    color: #fff;
+}
+
+.sidebar a i {
+    margin-right: 8px;
+}
+
+.konten {
+    margin-left: 220px;
+}
+
+.topbar {
+    background: #fff;
+    padding: 15px 25px;
+    text-align: right;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.kotak {
+    background: #fff;
+    padding: 25px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.table thead th {
+    background-color: #0d6efd;
+    color: #fff;
+}
+
+.card-info {
+    border: none;
+    color: #fff;
+}
+
+.card-info i {
+    font-size: 40px;
+    opacity: 0.6;
+}
+
+.halaman-login {
+    background-color: #0d6efd;
+    min-height: 100vh;
+}
+
+footer {
+    color: #888;
+    font-size: 13px;
+}
+
+/* waktu dicetak, yang tampil cuma isi laporannya */
+@media print {
+    .sidebar, .topbar, footer, .no-print, .kotak > h4, .kotak > hr {
+        display: none !important;
+    }
+    .konten {
+        margin-left: 0;
+    }
+    .kotak {
+        box-shadow: none;
+        padding: 0;
+    }
+    body {
+        background: #fff;
+    }
+}
